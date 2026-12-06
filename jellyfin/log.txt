@@ -1,0 +1,12 @@
+Dec 06 01:02:06 runnervmdxvd2 jellyfin[4019]: [01:02:06] [INF] Loaded plugin: Lumière 1.1.73.0
+Dec 06 01:02:07 runnervmdxvd2 jellyfin[4019]: [01:02:07] [INF] Daily trigger for Update Lumière posters set to fire at 2026-12-06 04:00:00.000 +00:00, which is 02:57:52.3338855 from now.
+Dec 06 01:02:17 runnervmdxvd2 jellyfin[4019]: [01:02:17] [INF] Lumière: new poster for Season 1
+Dec 06 01:02:18 runnervmdxvd2 jellyfin[4019]: [01:02:18] [INF] Lumière: new poster for Breaking Bad
+Dec 06 01:02:22 runnervmdxvd2 jellyfin[4019]: [01:02:22] [INF] Lumière: new poster for Arrival (2016)
+Dec 06 01:02:23 runnervmdxvd2 jellyfin[4019]: [01:02:23] [INF] Lumière: new poster for Season 1
+Dec 06 01:02:24 runnervmdxvd2 jellyfin[4019]: [01:02:24] [INF] Lumière: new poster for Breaking Bad
+Dec 06 01:02:27 runnervmdxvd2 jellyfin[4019]: [01:02:27] [INF] Lumière: new poster for Arrival
+Dec 06 01:02:28 runnervmdxvd2 jellyfin[4019]: [01:02:28] [INF] Lumière: new poster for Inception
+Dec 06 01:02:31 runnervmdxvd2 jellyfin[4019]: [01:02:31] [INF] Lumière: new poster for The Shawshank Redemption
+Dec 06 01:02:41 runnervmdxvd2 jellyfin[4019]: [01:02:41] [INF] Lumière: 0 updated, 5 already up to date, 0 no poster found, 0 skipped, 0 failed (of 5)
+Dec 06 01:02:41 runnervmdxvd2 jellyfin[4019]: [01:02:41] [INF] Update Lumière posters Completed after 0 minute(s) and 0 seconds
