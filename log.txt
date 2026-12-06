@@ -1,0 +1,20 @@
+Dec 06 00:58:07 runnervmdxvd2 jellyfin[3295]: System.Threading.Tasks.TaskCanceledException: A task was canceled.
+Dec 06 00:58:07 runnervmdxvd2 jellyfin[3295]:    at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+Dec 06 00:58:07 runnervmdxvd2 jellyfin[3295]: System.Threading.Tasks.TaskCanceledException: A task was canceled.
+Dec 06 00:58:07 runnervmdxvd2 jellyfin[3295]:    at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+Dec 06 00:58:13 runnervmdxvd2 jellyfin[3718]: [00:58:13] [INF] Loaded assembly SixLabors.ImageSharp.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13 from /var/lib/jellyfin/plugins/Lumiere_showcase/SixLabors.ImageSharp.Drawing.dll
+Dec 06 00:58:13 runnervmdxvd2 jellyfin[3718]: [00:58:13] [INF] Loaded assembly SixLabors.ImageSharp, Version=3.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13 from /var/lib/jellyfin/plugins/Lumiere_showcase/SixLabors.ImageSharp.dll
+Dec 06 00:58:13 runnervmdxvd2 jellyfin[3718]: [00:58:13] [INF] Loaded assembly SixLabors.Fonts, Version=2.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13 from /var/lib/jellyfin/plugins/Lumiere_showcase/SixLabors.Fonts.dll
+Dec 06 00:58:13 runnervmdxvd2 jellyfin[3718]: [00:58:13] [INF] Loaded assembly BetterPosters, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null from /var/lib/jellyfin/plugins/Lumiere_showcase/BetterPosters.dll
+Dec 06 00:58:13 runnervmdxvd2 jellyfin[3718]: [00:58:13] [INF] Loaded plugin: Lumière 1.0.0.0
+Dec 06 00:58:15 runnervmdxvd2 jellyfin[3718]: [00:58:15] [INF] Daily trigger for Update Lumière posters set to fire at 2026-12-06 04:00:00.000 +00:00, which is 03:01:44.4661218 from now.
+Dec 06 00:58:23 runnervmdxvd2 jellyfin[3718]: System.IO.IOException: The process cannot access the file '/var/lib/jellyfin/metadata/library/ed/ed5d2f4f63abe3f160d4ac95249326dd/poster.jpg' because it is being used by another process.
+Dec 06 00:58:23 runnervmdxvd2 jellyfin[3718]:    at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, UnixFileMode openPermissions, Int64& fileLength, UnixFileMode& filePermissions, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+Dec 06 00:58:23 runnervmdxvd2 jellyfin[3718]: [00:58:23] [INF] Lumière: no poster for The Dark Knight yet, trying again in 00:10:00
+Dec 06 00:58:25 runnervmdxvd2 jellyfin[3718]: [00:58:25] [INF] Lumière: new poster for The Dark Knight
+Dec 06 00:58:28 runnervmdxvd2 jellyfin[3718]: [00:58:28] [INF] Lumière: new poster for Dune
+Dec 06 00:58:31 runnervmdxvd2 jellyfin[3718]: [00:58:31] [INF] Lumière: new poster for Logan
+Dec 06 00:58:33 runnervmdxvd2 jellyfin[3718]: [00:58:33] [INF] Lumière: new poster for Oppenheimer
+Dec 06 00:58:35 runnervmdxvd2 jellyfin[3718]: [00:58:35] [INF] Lumière: new poster for Parasite
+Dec 06 00:58:38 runnervmdxvd2 jellyfin[3718]: [00:58:38] [INF] Lumière: new poster for Spider-Man: Across the Spider-Verse
+Dec 06 00:58:40 runnervmdxvd2 jellyfin[3718]: [00:58:40] [INF] Lumière: new poster for Triple Frontier
