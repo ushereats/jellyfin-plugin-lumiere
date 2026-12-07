@@ -29,7 +29,7 @@ jobs:
       - name: Showcase
         run: |
           python3 -c "import PIL" 2>/dev/null || pip install --quiet pillow
-          SHOWCASE_SET="${{ inputs.set }}" bash ci/showcase.sh dist/lumiere.zip showcase
+          SHOWCASE_SET="${{ inputs.set }}" FETCH_URLS="https://image.tmdb.org/t/p/original/dJSzxBvuohDT5vVlt68KDCK2gX0.jpg https://image.tmdb.org/t/p/original/UDNQqnsq0B9I8MJYWFdXRQ8T0U.jpg" bash ci/showcase.sh dist/lumiere.zip showcase
       - name: Save (branch "showcase")
         if: always()
         run: |

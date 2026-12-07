@@ -6,6 +6,11 @@
 set -eo pipefail
 SRC="$1"; OUT="$2"
 mkdir -p "$OUT"
+# fetch: just download the given image URLs (for mockups), nothing else
+if [ "$SHOWCASE_SET" = "fetch" ]; then
+  n=0; for u in $FETCH_URLS; do n=$((n+1)); curl -fsSL "$u" -o "$OUT/fetch-$n.jpg" && echo "ok $u"; done
+  exit 0
+fi
 J=http://localhost:8096
 AUTH='MediaBrowser Client="ci", Device="ci", DeviceId="ci-showcase", Version="1.0"'
 
