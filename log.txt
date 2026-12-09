@@ -1,0 +1,17 @@
+Dec 09 07:33:51 ip-10-0-137-179 jellyfin[3316]: [07:33:51] [INF] No local manifest exists for plugin Lumière. Skipping manifest reconciliation.
+Dec 09 07:33:51 ip-10-0-137-179 jellyfin[3316]: [07:33:51] [INF] Plugin installed: Lumière 1.1.84.0
+Dec 09 07:33:52 ip-10-0-137-179 jellyfin[3456]: [07:33:52] [INF] Loaded assembly SixLabors.Fonts, Version=2.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13 from /var/lib/jellyfin/plugins/Lumière_1.1.84.0/SixLabors.Fonts.dll
+Dec 09 07:33:52 ip-10-0-137-179 jellyfin[3456]: [07:33:52] [INF] Loaded assembly BetterPosters, Version=1.1.84.0, Culture=neutral, PublicKeyToken=null from /var/lib/jellyfin/plugins/Lumière_1.1.84.0/BetterPosters.dll
+Dec 09 07:33:52 ip-10-0-137-179 jellyfin[3456]: [07:33:52] [INF] Loaded assembly SixLabors.ImageSharp, Version=3.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13 from /var/lib/jellyfin/plugins/Lumière_1.1.84.0/SixLabors.ImageSharp.dll
+Dec 09 07:33:52 ip-10-0-137-179 jellyfin[3456]: [07:33:52] [INF] Loaded assembly SixLabors.ImageSharp.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13 from /var/lib/jellyfin/plugins/Lumière_1.1.84.0/SixLabors.ImageSharp.Drawing.dll
+Dec 09 07:33:53 ip-10-0-137-179 jellyfin[3456]: [07:33:53] [INF] Loaded plugin: Lumière 1.1.84.0
+Dec 09 07:33:53 ip-10-0-137-179 jellyfin[3456]: [07:33:53] [INF] Daily trigger for Update Lumière posters set to fire at 2026-12-10 04:00:00.000 +00:00, which is 20:26:06.0504697 from now.
+Dec 09 07:34:01 ip-10-0-137-179 jellyfin[3456]: [07:34:01] [INF] Lumière: new poster for Season 1
+Dec 09 07:34:01 ip-10-0-137-179 jellyfin[3456]: [07:34:01] [INF] Lumière: new poster for Breaking Bad
+Dec 09 07:34:06 ip-10-0-137-179 jellyfin[3456]: [07:34:06] [INF] Lumière: new poster for Season 1
+Dec 09 07:34:07 ip-10-0-137-179 jellyfin[3456]: [07:34:07] [INF] Lumière: new poster for Breaking Bad
+Dec 09 07:34:09 ip-10-0-137-179 jellyfin[3456]: [07:34:09] [INF] Lumière: new poster for Arrival
+Dec 09 07:34:10 ip-10-0-137-179 jellyfin[3456]: [07:34:10] [INF] Lumière: new poster for Inception
+Dec 09 07:34:12 ip-10-0-137-179 jellyfin[3456]: [07:34:12] [INF] Lumière: new poster for The Shawshank Redemption
+Dec 09 07:34:22 ip-10-0-137-179 jellyfin[3456]: [07:34:22] [INF] Lumière: 0 updated, 5 already up to date, 0 no poster found, 0 skipped, 0 failed (of 5)
+Dec 09 07:34:22 ip-10-0-137-179 jellyfin[3456]: [07:34:22] [INF] Update Lumière posters Completed after 0 minute(s) and 0 seconds
